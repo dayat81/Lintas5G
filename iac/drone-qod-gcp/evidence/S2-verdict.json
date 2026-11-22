@@ -1,0 +1,211 @@
+{
+ "rows": [
+  {
+   "run": "c-4-off-1",
+   "src": "probe(iperf control failed under congestion)",
+   "mbit": 4,
+   "mode": "off",
+   "rep": 1,
+   "delivered_pct": 31.7,
+   "loss_pct": 68.3,
+   "delivered_mbit": 1.27,
+   "rtt_p50_ms": 963.5,
+   "rtt_p95_ms": 971.5,
+   "probe_loss_pct": 68.3,
+   "qfi_not1": null,
+   "iperf_connected": false
+  },
+  {
+   "run": "c-4-off-2",
+   "src": "probe(iperf control failed under congestion)",
+   "mbit": 4,
+   "mode": "off",
+   "rep": 2,
+   "delivered_pct": 35.8,
+   "loss_pct": 64.2,
+   "delivered_mbit": 1.43,
+   "rtt_p50_ms": 963.1,
+   "rtt_p95_ms": 970.5,
+   "probe_loss_pct": 64.2,
+   "qfi_not1": null,
+   "iperf_connected": false
+  },
+  {
+   "run": "c-4-off-3",
+   "src": "probe(iperf control failed under congestion)",
+   "mbit": 4,
+   "mode": "off",
+   "rep": 3,
+   "delivered_pct": 32.5,
+   "loss_pct": 67.5,
+   "delivered_mbit": 1.3,
+   "rtt_p50_ms": 963.6,
+   "rtt_p95_ms": 971.4,
+   "probe_loss_pct": 67.5,
+   "qfi_not1": null,
+   "iperf_connected": false
+  },
+  {
+   "run": "c-4-on-1",
+   "src": "iperf+n3pcap",
+   "mbit": 4,
+   "mode": "on",
+   "rep": 1,
+   "delivered_pct": 100.0,
+   "loss_pct": 0.0,
+   "delivered_mbit": 4.0,
+   "rtt_p50_ms": 15.0,
+   "rtt_p95_ms": 24.4,
+   "probe_loss_pct": 0.0,
+   "qfi_not1": 1.0,
+   "iperf_connected": true
+  },
+  {
+   "run": "c-4-on-2",
+   "src": "iperf+n3pcap",
+   "mbit": 4,
+   "mode": "on",
+   "rep": 2,
+   "delivered_pct": 100.0,
+   "loss_pct": 0.0,
+   "delivered_mbit": 4.0,
+   "rtt_p50_ms": 14.2,
+   "rtt_p95_ms": 22.4,
+   "probe_loss_pct": 0.0,
+   "qfi_not1": 0.0,
+   "iperf_connected": true
+  },
+  {
+   "run": "c-4-on-3",
+   "src": "iperf+n3pcap",
+   "mbit": 4,
+   "mode": "on",
+   "rep": 3,
+   "delivered_pct": 100.0,
+   "loss_pct": 0.0,
+   "delivered_mbit": 4.0,
+   "rtt_p50_ms": 14.6,
+   "rtt_p95_ms": 23.3,
+   "probe_loss_pct": 0.0,
+   "qfi_not1": 0.0,
+   "iperf_connected": true
+  },
+  {
+   "run": "c-5-off-1",
+   "src": "probe(iperf control failed under congestion)",
+   "mbit": 5,
+   "mode": "off",
+   "rep": 1,
+   "delivered_pct": 33.5,
+   "loss_pct": 66.5,
+   "delivered_mbit": 1.68,
+   "rtt_p50_ms": 964.2,
+   "rtt_p95_ms": 971.5,
+   "probe_loss_pct": 66.5,
+   "qfi_not1": null,
+   "iperf_connected": false
+  },
+  {
+   "run": "c-5-off-2",
+   "src": "probe(iperf control failed under congestion)",
+   "mbit": 5,
+   "mode": "off",
+   "rep": 2,
+   "delivered_pct": 34.0,
+   "loss_pct": 66.0,
+   "delivered_mbit": 1.7,
+   "rtt_p50_ms": 963.1,
+   "rtt_p95_ms": 970.1,
+   "probe_loss_pct": 66.0,
+   "qfi_not1": null,
+   "iperf_connected": false
+  },
+  {
+   "run": "c-5-off-3",
+   "src": "probe(iperf control failed under congestion)",
+   "mbit": 5,
+   "mode": "off",
+   "rep": 3,
+   "delivered_pct": 36.3,
+   "loss_pct": 63.7,
+   "delivered_mbit": 1.82,
+   "rtt_p50_ms": 963.1,
+   "rtt_p95_ms": 969.9,
+   "probe_loss_pct": 63.7,
+   "qfi_not1": null,
+   "iperf_connected": false
+  },
+  {
+   "run": "c-5-on-1",
+   "src": "iperf+n3pcap",
+   "mbit": 5,
+   "mode": "on",
+   "rep": 1,
+   "delivered_pct": 100.0,
+   "loss_pct": 0.0,
+   "delivered_mbit": 5.0,
+   "rtt_p50_ms": 15.2,
+   "rtt_p95_ms": 24.2,
+   "probe_loss_pct": 0.0,
+   "qfi_not1": 0.0,
+   "iperf_connected": true
+  },
+  {
+   "run": "c-5-on-2",
+   "src": "iperf+n3pcap",
+   "mbit": 5,
+   "mode": "on",
+   "rep": 2,
+   "delivered_pct": 100.0,
+   "loss_pct": 0.0,
+   "delivered_mbit": 5.0,
+   "rtt_p50_ms": 15.8,
+   "rtt_p95_ms": 23.1,
+   "probe_loss_pct": 0.0,
+   "qfi_not1": 0.0,
+   "iperf_connected": true
+  },
+  {
+   "run": "c-5-on-3",
+   "src": "iperf+n3pcap",
+   "mbit": 5,
+   "mode": "on",
+   "rep": 3,
+   "delivered_pct": 100.0,
+   "loss_pct": 0.0,
+   "delivered_mbit": 5.0,
+   "rtt_p50_ms": 15.7,
+   "rtt_p95_ms": 23.4,
+   "probe_loss_pct": 0.0,
+   "qfi_not1": 0.0,
+   "iperf_connected": true
+  }
+ ],
+ "4M": {
+  "on": {
+   "delivered_ge95": true,
+   "loss_le1": true,
+   "qfi_ge99": false,
+   "rtt_p95_lt140": true
+  },
+  "control": {
+   "delivered_lt90": true,
+   "rtt_p95_higher": true
+  },
+  "PASS": false
+ },
+ "5M": {
+  "on": {
+   "delivered_ge95": true,
+   "loss_le1": true,
+   "qfi_ge99": false,
+   "rtt_p95_lt140": true
+  },
+  "control": {
+   "delivered_lt90": true,
+   "rtt_p95_higher": true
+  },
+  "PASS": false
+ },
+ "PASS": false
+}
